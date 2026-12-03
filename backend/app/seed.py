@@ -1,5 +1,6 @@
 from app.db import 连接
 from app.modules import 影卷栈
+from app.modules import 邻池快照禁串 as 邻池禁串
 
 空桩说明 = {
     "快照半截回滚": "空桩待实装",
@@ -39,5 +40,7 @@ def 初始化库() -> None:
             影卷栈.演示清台(c)
         else:
             c.commit()
+        # 池域种子：本池快照可克隆（带池照）；邻池快照 FOREIGN-SNAP 护照栏空。
+        邻池禁串.铺池种子(c)
     finally:
         c.close()

@@ -77,3 +77,5 @@ th, td { padding: 9px 10px; border-bottom: 1px solid var(--线); text-align: lef
 th { background: #f3f6fa; color: var(--次); font-weight: 600; }
 .空 { color: var(--次); }
 .错 { color: #a33; white-space: pre-wrap; }
+.ok { color: #1a7f37; white-space: pre-wrap; }
+select { padding: 7px 9px; border: 1px solid var(--线); border-radius: 6px; background: #fff; font-size: 13px; }

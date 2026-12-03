@@ -43,7 +43,7 @@ export default function 总览台() {
         </div>
       )}
       <h2 style={{ marginTop: 18 }}>空桩</h2>
-      <p>邻题扩展入口，当前均为空态。</p>
+      <p>邻题扩展入口；「邻池快照禁串」已实装池护照核证与本池/邻池拆入口，其余空桩待实装。</p>
       <div className="表壳">
         <table>
           <thead>
